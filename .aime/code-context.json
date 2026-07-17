@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "project": {
+    "name": "app",
+    "stack": [],
+    "createdAt": "2026-07-17T14:01:37.867Z"
+  },
+  "files": {
+    "package.json": {
+      "lines": 29,
+      "lastModified": "2026-07-17T14:02:26.756Z",
+      "summary": "Package configuration",
+      "exports": [],
+      "imports": []
+    },
+    "tsconfig.json": {
+      "lines": 24,
+      "lastModified": "2026-07-17T14:02:33.379Z",
+      "summary": "TypeScript configuration",
+      "exports": [],
+      "imports": []
+    },
+    "tsconfig.node.json": {
+      "lines": 12,
+      "lastModified": "2026-07-17T14:02:37.635Z",
+      "summary": "Configuration file",
+      "exports": [],
+      "imports": []
+    },
+    "tailwind.config.js": {
+      "lines": 19,
+      "lastModified": "2026-07-17T14:02:38.203Z",
+      "summary": "Configuration file",
+      "exports": [
+        "default"
+      ],
+      "imports": []
+    },
+    "postcss.config.js": {
+      "lines": 2,
+      "lastModified": "2026-07-17T14:02:38.362Z",
+      "summary": "Configuration file",
+      "exports": [
+        "default"
+      ],
+      "imports": []
+    },
+    "index.html": {
+      "lines": 22,
+      "lastModified": "2026-07-17T14:02:46.394Z",
+      "summary": "HTML entry point",
+      "exports": [],
+      "imports": []
+    },
+    "src/index.css": {
+      "lines": 48,
+      "lastModified": "2026-07-17T14:02:56.206Z",
+      "summary": "Stylesheet",
+      "exports": [],
+      "imports": []
+    },
+    "src/context/ThemeContext.tsx": {
+      "lines": 43,
+      "lastModified": "2026-07-17T14:03:02.424Z",
+      "summary": "ThemeProvider component",
+      "exports": [
+        "ThemeProvider",
+        "useTheme"
+      ],
+      "imports": [
+        "react"
+      ]
+    },
+    "src/hooks/useCrudState.ts": {
+      "lines": 44,
+      "lastModified": "2026-07-17T14:03:10.770Z",
+      "summary": "useCrudState hook",
+      "exports": [
+        "CrudState",
+        "useCrudState"
+      ],
+      "imports": [
+        "react"
+      ]
+    },
+    "src/components/ConfirmDialog.tsx": {
+      "lines": 56,
+      "lastModified": "2026-07-17T14:03:21.637Z",
+      "summary": "ConfirmDialog component",
+      "exports": [
+        "default:ConfirmDialog"
+      ],
+      "imports": [
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/components/FormModal.tsx": {
+      "lines": 43,
+      "lastModified": "2026-07-17T14:03:30.470Z",
+      "summary": "FormModal component",
+      "exports": [
+        "default:FormModal"
+      ],
+      "imports": [
+        "framer-motion",
+        "lucide-react",
+        "react"
+      ]
+    },
+    "src/components/EmptyState.tsx": {
+      "lines": 25,
+      "lastModified": "2026-07-17T14:03:35.705Z",
+      "summary": "EmptyState component",
+      "exports": [
+        "default:EmptyState"
+      ],
+      "imports": [
+        "lucide-react"
+      ]
+    },
+    "src/components/Layout.tsx": {
+      "lines": 140,
+      "lastModified": "2026-07-17T14:03:58.467Z",
+      "summary": "Layout component",
+      "exports": [
+        "default:Layout"
+      ],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "lucide-react",
+        "../context/ThemeContext"
+      ]
+    },
+    "src/pages/Home.tsx": {
+      "lines": 257,
+      "lastModified": "2026-07-17T14:04:42.274Z",
+      "summary": "Home component",
+      "exports": [
+        "default:Home"
+      ],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/About.tsx": {
+      "lines": 163,
+      "lastModified": "2026-07-17T14:05:16.609Z",
+      "summary": "About component",
+      "exports": [
+        "default:About"
+      ],
+      "imports": [
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/Portfolio.tsx": {
+      "lines": 233,
+      "lastModified": "2026-07-17T14:06:35.665Z",
+      "summary": "Portfolio component",
+      "exports": [
+        "default:Portfolio"
+      ],
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/Skills.tsx": {
+      "lines": 259,
+      "lastModified": "2026-07-17T14:07:16.214Z",
+      "summary": "Skills component",
+      "exports": [
+        "default:Skills"
+      ],
+      "imports": [
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/Career.tsx": {
+      "lines": 187,
+      "lastModified": "2026-07-17T14:07:53.200Z",
+      "summary": "Career component",
+      "exports": [
+        "default:Career"
+      ],
+      "imports": [
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/Blog.tsx": {
+      "lines": 221,
+      "lastModified": "2026-07-17T14:08:44.586Z",
+      "summary": "Blog component",
+      "exports": [
+        "default:Blog"
+      ],
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/Contact.tsx": {
+      "lines": 202,
+      "lastModified": "2026-07-17T14:09:20.067Z",
+      "summary": "Contact component",
+      "exports": [
+        "default:Contact"
+      ],
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react"
+      ]
+    },
+    "src/pages/ModelOverview.tsx": {
+      "lines": 129,
+      "lastModified": "2026-07-17T14:09:47.439Z",
+      "summary": "ModelOverview component",
+      "exports": [
+        "default:ModelOverview"
+      ],
+      "imports": [
+        "framer-motion",
+        "react-router-dom",
+        "lucide-react"
+      ]
+    },
+    "src/App.tsx": {
+      "lines": 66,
+      "lastModified": "2026-07-17T14:09:56.395Z",
+      "summary": "App component",
+      "exports": [
+        "default:App"
+      ],
+      "imports": [
+        "react",
+        "react-router-dom",
+        "./context/ThemeContext",
+        "./components/Layout",
+        "./pages/Home",
+        "./pages/About",
+        "./pages/Portfolio",
+        "./pages/Skills",
+        "./pages/Career",
+        "./pages/Blog",
+        "./pages/Contact",
+        "./pages/ModelOverview"
+      ]
+    },
+    "src/main.tsx": {
+      "lines": 11,
+      "lastModified": "2026-07-17T14:10:00.438Z",
+      "summary": "main component",
+      "exports": [],
+      "imports": [
+        "react",
+        "react-dom/client",
+        "./App",
+        "./index.css"
+      ]
+    },
+    "public/seed.json": {
+      "lines": 13,
+      "lastModified": "2026-07-17T14:10:03.134Z",
+      "summary": "seed.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/customers.json": {
+      "lines": 11,
+      "lastModified": "2026-07-17T14:10:10.526Z",
+      "summary": "customers.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/functions.json": {
+      "lines": 91,
+      "lastModified": "2026-07-17T14:10:36.779Z",
+      "summary": "functions.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/experiences.json": {
+      "lines": 73,
+      "lastModified": "2026-07-17T14:10:52.342Z",
+      "summary": "experiences.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/information.json": {
+      "lines": 73,
+      "lastModified": "2026-07-17T14:11:18.369Z",
+      "summary": "information.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/knowledge.json": {
+      "lines": 22,
+      "lastModified": "2026-07-17T14:11:28.966Z",
+      "summary": "knowledge.json",
+      "exports": [],
+      "imports": []
+    },
+    ".aime/blueprint/services.json": {
+      "lines": 61,
+      "lastModified": "2026-07-17T14:11:46.283Z",
+      "summary": "services.json",
+      "exports": [],
+      "imports": []
+    }
+  },
+  "dependencies": {},
+  "recentChanges": [
+    {
+      "timestamp": "2026-07-17T14:11:46.163Z",
+      "file": ".aime/blueprint/services.json",
+      "change": "modifyd .aime/blueprint/services.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:11:28.828Z",
+      "file": ".aime/blueprint/knowledge.json",
+      "change": "modifyd .aime/blueprint/knowledge.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:11:18.238Z",
+      "file": ".aime/blueprint/information.json",
+      "change": "modifyd .aime/blueprint/information.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:10:52.229Z",
+      "file": ".aime/blueprint/experiences.json",
+      "change": "modifyd .aime/blueprint/experiences.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:10:36.655Z",
+      "file": ".aime/blueprint/functions.json",
+      "change": "modifyd .aime/blueprint/functions.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:10:10.403Z",
+      "file": ".aime/blueprint/customers.json",
+      "change": "modifyd .aime/blueprint/customers.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:10:02.986Z",
+      "file": "public/seed.json",
+      "change": "modifyd public/seed.json",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:09:59.579Z",
+      "file": "src/main.tsx",
+      "change": "modifyd src/main.tsx",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:09:56.278Z",
+      "file": "src/App.tsx",
+      "change": "modifyd src/App.tsx",
+      "type": "modify"
+    },
+    {
+      "timestamp": "2026-07-17T14:09:47.203Z",
+      "file": "src/pages/ModelOverview.tsx",
+      "change": "modifyd src/pages/ModelOverview.tsx",
+      "type": "modify"
+    }
+  ]
+}

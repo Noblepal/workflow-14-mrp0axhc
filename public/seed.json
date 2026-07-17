@@ -1,0 +1,12 @@
+{
+  "projects": [
+    { "id": "s1", "title": "E-Commerce Platform", "domain": "Web", "shortDesc": "Scalable marketplace handling 2M+ daily transactions." },
+    { "id": "s2", "title": "Fitness Coaching App", "domain": "Mobile", "shortDesc": "AI-powered app with 5M+ downloads." },
+    { "id": "s3", "title": "Multi-Cloud Service Mesh", "domain": "Cloud", "shortDesc": "Unified mesh across AWS, GCP, and Azure." }
+  ],
+  "articles": [
+    { "id": "b1", "title": "What 20 Years of Debugging Taught Me", "category": "Architecture" },
+    { "id": "b2", "title": "Building LLM-Powered Applications", "category": "AI & ML" },
+    { "id": "b3", "title": "20 Years, 20 Lessons", "category": "Career" }
+  ]
+}
